@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-heading: "Inter Tight", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+
+  --color-primary-500: #0099FF;
+  --color-primary-600: #0088E6;
+  --color-secondary-500: #003B73;
+  --color-secondary-600: #002B54;
+  --color-accent-500: #00D084;
+  --color-accent-600: #00B975;
+  --color-neutral-50: #F8FAFC;
+  --color-text-main: #0F172A;
+}
+
+@layer base {
+  body {
+    @apply bg-neutral-50 text-text-main font-sans antialiased selection:bg-primary-500 selection:text-white;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading tracking-tight;
+  }
+}

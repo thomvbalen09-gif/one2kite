@@ -1,0 +1,6 @@
+{
+  "name": "One2Kite",
+  "description": "Premium Nederlandse kitesurfschool applicatie.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
